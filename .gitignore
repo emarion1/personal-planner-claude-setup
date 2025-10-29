@@ -1,0 +1,22 @@
+# Personal data (should be in private repository)
+daily-logs/
+*.log
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Personal notes (if any)
+personal-notes/
+private/
